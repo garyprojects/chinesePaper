@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+requests
+pandas
+openpyxl
+python-multipart
+
+# Optional (recommended by Phase 0)
+loguru
+diskcache
+sqlmodel
+opencc
+jieba

@@ -1,0 +1,18 @@
+{
+  "ollama_host": "http://localhost:11434",
+  "default_model": "qwen3:8b",
+  "models": [
+    {
+      "id": "qwen3:8b",
+      "name": "Qwen3 8B",
+      "description": "Chinese-capable instruction model, good for structured Q&A generation. Recommended for faster generation speed.",
+      "performance_note": "Typically faster than GLM-4.7 for Q&A generation tasks"
+    },
+    {
+      "id": "glm-4.7-flash:latest",
+      "name": "GLM-4.7 Flash",
+      "description": "Chinese LLM with good quality output. May be slower than Qwen3:8b for structured generation tasks.",
+      "performance_note": "May take longer to generate responses; timeout set to 300s to accommodate"
+    }
+  ]
+}
